@@ -189,8 +189,17 @@
         const aboutBtn = document.getElementById("aboutBtn");
         const aboutBox = document.getElementById("aboutBox");
 
-        aboutBtn.addEventListener("click", () => {
+        aboutBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
           aboutBox.classList.toggle("show");
+        });
+
+        aboutBox.addEventListener("click", (e) => {
+          e.stopPropagation();
+        });
+
+        document.addEventListener("click", () => {
+          aboutBox.classList.remove("show");
         });
       });
     </script>
