@@ -36,7 +36,8 @@ export const VERSIONS = [
   { id: "26.1 VV", name: "26.1", group: "Vibrant Visuals" },
   { id: "26.30 VV", name: "26.30", group: "Vibrant Visuals" },
   { id: "26.50 VV", name: "26.50", group: "Vibrant Visuals" },
-
+  { id: "26.70 VV", name: "26.70", group: "Vibrant Visuals" },
+  
   { id: "navidad", name: "Navidad", group: "Fechas especiales" },
   { id: "hallowen21", name: "Hallowen 2021", group: "Fechas especiales" },
   { id: "hallowen22", name: "Hallowen 2022", group: "Fechas especiales" },
