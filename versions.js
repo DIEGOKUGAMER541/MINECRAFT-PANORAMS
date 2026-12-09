@@ -4,7 +4,7 @@ export const GROUPS = [
   "Vibrant Visuals",
   "Fechas especiales",
 ];
-export const LATEST = "26.50";
+export const LATEST = "26.70";
 export const VERSIONS = [
   { id: "beta", name: "MOVIL", group: "Beta y Preview" },
   { id: "preview", name: "PC", group: "Beta y Preview" },
@@ -28,6 +28,7 @@ export const VERSIONS = [
   { id: "26.1", name: "26.1", group: "Oficiales" },
   { id: "26.30", name: "26.30", group: "Oficiales" },
   { id: "26.50", name: "26.50", group: "Oficiales" },
+  { id: "26.70", name: "26.70", group: "Oficiales" },
 
   { id: "1.21.90 VV", name: "1.21.90", group: "Vibrant Visuals" },
   { id: "1.21.111 VV", name: "1.21.111", group: "Vibrant Visuals" },
